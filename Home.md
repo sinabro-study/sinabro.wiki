@@ -1,1 +1,2 @@
-Welcome to the sinabro wiki!
+위키에 오신걸 환영합니다!
+학습한 내용을 작성하고 공유하는 위키입니다.
