@@ -1,13 +1,7 @@
-### 📂 Category
+## 📂 Category
 
----
-
-🚀 [[Projects]]
-
-🔥 [[Trouble Shooting|Troubleshooting]]
-
-📐 [[Design & Architecture|Design-Architecture]]
-
-📚 [[Tech Notes|Tech-Notes]]
-
-📖 [[Books]]
+### 🚀 [[Projects]]
+### 🔥 [[Trouble Shooting|Troubleshooting]]
+### 📐 [[Design & Architecture|Design-Architecture]]
+### 📚 [[Tech Notes|Tech-Notes]]
+### 📖 [[Books]]
