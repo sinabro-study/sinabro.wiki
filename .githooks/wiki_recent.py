@@ -40,11 +40,12 @@ pages = [
 ]
 recent = sorted(pages, key=lambda p: p[1], reverse=True)[:LIMIT]
 
-body = "\n".join(
-    f"- [[{title(p)}|{p}]] <sub>{datetime.fromtimestamp(t, KST):%Y-%m-%d %H:%M}</sub>"
+# Home 이 가운데 정렬이라 목록 기호 없이 한 줄씩 나열한다
+body = "<br>\n".join(
+    f"[[{title(p)}|{p}]] <sub>{datetime.fromtimestamp(t, KST):%Y-%m-%d %H:%M}</sub>"
     for p, t in recent
 )
 home = wiki / "Home.md"
 text = home.read_text()
-home.write_text(re.sub(f"{START}.*?{END}", f"{START}\n{body}\n{END}", text, flags=re.S))
+home.write_text(re.sub(f"{START}.*?{END}", f"{START}\n\n{body}\n\n{END}", text, flags=re.S))
 print(body)
