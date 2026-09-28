@@ -1,0 +1,5 @@
+#!/bin/sh
+# 커밋 전에 Home.md 의 최근 글 목록을 갱신해 같은 커밋에 포함한다
+root="$(git rev-parse --show-toplevel)"
+python3 "$root/.githooks/wiki_recent.py" "$root" > /dev/null || exit 1
+git add "$root/Home.md"
