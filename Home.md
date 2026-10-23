@@ -31,9 +31,9 @@
 
 <!-- RECENT:START -->
 
+[[그림과 실습으로 배우는 쿠버네티스 02|Books-그림과-실습으로-배우는-쿠버네티스-02]] <sub>2026-10-23 20:19</sub><br>
 [[Projects Phase 01 Atomic Update|Projects-Phase-01-Atomic-Update]] <sub>2026-10-23 16:55</sub><br>
 [[Projects Phase 01 Single Application No Explicit Lock|Projects-Phase-01-Single-Application-No-Explicit-Lock]] <sub>2026-10-20 16:58</sub><br>
-[[그림과 실습으로 배우는 쿠버네티스 02|Books-그림과-실습으로-배우는-쿠버네티스-02]] <sub>2026-09-30 06:21</sub><br>
 [[그림과 실습으로 배우는 쿠버네티스 01|Books-그림과-실습으로-배우는-쿠버네티스-01]] <sub>2026-09-29 05:04</sub><br>
 [[Exclusive Lock 동시성 제어|Tech-DB-Exclusive-Lock-동시성-제어]] <sub>2025-07-13 16:49</sub>
 
