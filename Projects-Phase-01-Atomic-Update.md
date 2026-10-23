@@ -1,6 +1,6 @@
 # 시나리오
 
-[지난 1편 보기](./Projects-Phase-01-Atomic-Update.md)
+[[지난 1편 보기|Projects-Phase-01-Single-Application-No-Explicit-Lock]]
 
 치이카와 작가는 MD의 노력에 감명을 받아 지속적으로 판매를 진행하고 싶어한다. <br />
 판권은 해결된 상황이지만 아직 대량 물량 생산이 진행되지 않았다. <br />

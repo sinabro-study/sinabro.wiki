@@ -67,4 +67,4 @@
 
 To be Continue...
 
-[다음 2편 보기](./Projects-Phase-01-Atomic-Update.md)
+[[다음 2편 보기|Projects-Phase-01-Atomic-Update]]
